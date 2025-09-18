@@ -1,0 +1,32 @@
+buat file index.js
+
+copy dari (https://ai.google.dev/gemini-api/docs#javascript) ke dalam index.js
+
+buka (https://aistudio.google.com/apikey)
+
+pencet tombol CREATE API KEY
+
+buat file .env
+
+copy API key generated tersebut dan letakkan di .env (GEMINI_API_KEY = {api_keynya})
+
+jalankan (npm install express multer dotenv cors @google/genai) di terminal
+
+tambahkan di file index.js baris kedua (import "dotenv/config";)
+
+jalankan (node index) di terminal
+
+untuk membuktikan ubah di file index.js di bagian contents menjadi (contents: "Halo bro!",) maka output di terminal akan menjawabnya
+
+pastikan di package.json seperti ini
+{
+  "type": "module", //ini paling penting
+  "dependencies": {
+    "@google/genai": "^1.20.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "multer": "^2.0.2"
+  }
+}
+
